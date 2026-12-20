@@ -2,7 +2,8 @@
 
 adaptive-dem tiles are ordinary lossless WebP images on the Web Mercator `{z}/{x}/{y}` grid. What is new is
 how finely each zoom level stores height: a tile keeps only the precision its pixels can show, so low zoom levels
-stop spending bytes on centimetres nobody can see.
+stop spending bytes on centimetres nobody can see. [tiles.md](tiles.md) explains this specification with a
+worked example.
 
 There are three encodings. Two are the encodings MapLibre GL JS and Mapbox GL JS already read; only `adaptive`
 needs the plugin.

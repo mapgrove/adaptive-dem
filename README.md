@@ -16,7 +16,8 @@ and stores the result as lossless WebP. Every height stays within `eps` of the s
 | `terrarium` encoding | 5.8 MB (52%) | nothing: plain Terrarium tiles |
 | `adaptive` encoding | 4.7 MB (42%) | the plugin, 1 ms per tile |
 
-More in [docs/benchmark.md](docs/benchmark.md); the format is in [docs/format.md](docs/format.md).
+[docs/tiles.md](docs/tiles.md) walks through a tile byte by byte and shows where the savings come from.
+Measurements are in [docs/benchmark.md](docs/benchmark.md) and the specification in [docs/format.md](docs/format.md).
 
 ## Encodings
 
