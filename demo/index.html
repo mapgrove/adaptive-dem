@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>adaptive-dem demo</title>
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<style>
+    html, body { margin: 0; height: 100%; font: 14px/1.4 system-ui, sans-serif; }
+    #map { position: absolute; inset: 0; }
+    #panel { position: absolute; top: 10px; left: 10px; background: #fffffff2; padding: 10px 14px; border-radius: 8px;
+             box-shadow: 0 1px 6px #0003; max-width: 360px; }
+    #panel h1 { font-size: 15px; margin: 0 0 6px; }
+    #panel label { display: block; margin: 3px 0; cursor: pointer; }
+    #panel small { color: #555; }
+    table { border-collapse: collapse; margin-top: 8px; width: 100%; }
+    th, td { padding: 2px 6px; text-align: right; font-variant-numeric: tabular-nums; }
+    th:first-child, td:first-child { text-align: left; }
+    tr.on td { font-weight: 600; }
+    #probe { margin-top: 8px; color: #333; }
+</style>
+</head>
+<body>
+<div id="map"></div>
+<div id="panel">
+    <h1>adaptive-dem</h1>
+    <label><input type="radio" name="ts" value="reference"> Terrain-RGB, 0.1 m at every zoom <small>(today)</small></label>
+    <label><input type="radio" name="ts" value="terrarium"> Terrarium, zoom-adaptive <small>(no plugin)</small></label>
+    <label><input type="radio" name="ts" value="adaptive"> adaptive <small>(plugin)</small></label>
+    <label><input type="checkbox" id="terrain" checked> 3D terrain</label>
+    <table id="sizes"></table>
+    <div id="loaded"></div>
+    <div id="probe">Click the map for the height there.</div>
+</div>
+<script type="module">
+import * as maplibregl from './vendor/maplibre-gl.mjs';
+import {installAdaptiveDem} from '../js/dist/src/index.js';
+
+installAdaptiveDem(maplibregl);
+
+const params = new URLSearchParams(location.search);
+const ts = ['reference', 'terrarium', 'adaptive'].includes(params.get('ts')) ? params.get('ts') : 'adaptive';
+const useTerrain = params.get('terrain') !== '0';
+document.querySelector(`input[value=${ts}]`).checked = true;
+document.getElementById('terrain').checked = useTerrain;
+const reload = () => {
+    const p = new URLSearchParams({ts: document.querySelector('input[name=ts]:checked').value, terrain: document.getElementById('terrain').checked ? '1' : '0'});
+    location.search = p.toString() + location.hash.replace(/^#/, '#');
+};
+document.querySelectorAll('input').forEach((el) => el.addEventListener('change', reload));
+
+const data = new URL('data/', location.href).href;
+const common = {type: 'raster-dem', tileSize: 512, minzoom: 8, maxzoom: 12, bounds: [7.5, 45.85, 8.1, 46.15]};
+const sources = {
+    // Compatible tilesets are plain raster-dem sources.
+    reference: {...common, tiles: [`${data}reference/{z}/{x}/{y}.webp`], encoding: 'mapbox'},
+    terrarium: {...common, tiles: [`${data}terrarium/{z}/{x}/{y}.webp`], encoding: 'terrarium'},
+    // The adaptive tileset goes through the plugin: its TileJSON carries the encoding parameters.
+    adaptive: {type: 'raster-dem', url: `adem://${data}adaptive/tiles.json`},
+};
+
+const map = new maplibregl.Map({
+    container: 'map',
+    hash: true,
+    center: [7.6586, 45.9763],
+    zoom: 12.3,
+    pitch: useTerrain ? 62 : 0,
+    bearing: -28,
+    maxPitch: 80,
+    style: {
+        version: 8,
+        sources: {dem: sources[ts]},
+        layers: [
+            {id: 'bg', type: 'background', paint: {'background-color': '#f2efe9'}},
+            {id: 'hillshade', type: 'hillshade', source: 'dem', paint: {'hillshade-exaggeration': 0.8}},
+        ],
+        terrain: useTerrain ? {source: 'dem', exaggeration: 1} : undefined,
+    },
+});
+map.addControl(new maplibregl.NavigationControl({visualizePitch: true}));
+window.map = map;
+
+// Tileset sizes from demo/build.sh
+const kb = (b) => (b / 1024).toLocaleString('en', {maximumFractionDigits: 0});
+fetch('data/sizes.json').then((r) => r.json()).then((sizes) => {
+    const zooms = Object.keys(sizes.reference).filter((k) => k !== 'total').sort((a, b) => a - b);
+    const ref = sizes.reference.total;
+    let html = `<tr><th>tileset (KB)</th>${zooms.map((z) => `<th>z${z}</th>`).join('')}<th>all</th><th></th></tr>`;
+    for (const [name, s] of Object.entries(sizes)) {
+        html += `<tr class="${name === ts ? 'on' : ''}"><td>${name}</td>${zooms.map((z) => `<td>${kb(s[z])}</td>`).join('')}` +
+            `<td>${kb(s.total)}</td><td>${Math.round((100 * s.total) / ref)}%</td></tr>`;
+    }
+    document.getElementById('sizes').innerHTML = html;
+});
+
+// Bytes this view loaded from the selected tileset
+let loaded = 0, count = 0;
+new PerformanceObserver((list) => {
+    for (const e of list.getEntries()) {
+        if (e.name.includes(`/data/${ts}/`) && e.name.endsWith('.webp')) { loaded += e.encodedBodySize; count++; }
+    }
+    document.getElementById('loaded').textContent = `This view: ${count} tiles, ${kb(loaded)} KB`;
+}).observe({type: 'resource', buffered: true});
+
+map.on('click', (e) => {
+    const h = useTerrain ? map.queryTerrainElevation(e.lngLat) : null;
+    document.getElementById('probe').textContent = h == null
+        ? 'Turn on 3D terrain to read heights.'
+        : `${e.lngLat.lng.toFixed(4)}, ${e.lngLat.lat.toFixed(4)}: ${h.toFixed(1)} m`;
+});
+</script>
+</body>
+</html>
