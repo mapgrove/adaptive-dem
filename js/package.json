@@ -1,0 +1,70 @@
+{
+  "name": "adaptive-dem",
+  "version": "0.1.0",
+  "description": "Zoom-adaptive elevation tiles for MapLibre GL JS and Mapbox GL JS: less than half the size of Terrain-RGB at an error bound you choose.",
+  "license": "BSD-3-Clause",
+  "author": "mapgrove",
+  "homepage": "https://github.com/mapgrove/adaptive-dem#readme",
+  "bugs": {
+    "url": "https://github.com/mapgrove/adaptive-dem/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mapgrove/adaptive-dem.git",
+    "directory": "js"
+  },
+  "keywords": [
+    "maplibre",
+    "mapbox",
+    "terrain",
+    "dem",
+    "elevation",
+    "raster-dem",
+    "terrarium",
+    "webp"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "files": [
+    "dist/src"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p .",
+    "typecheck": "tsc -p tsconfig.check.json",
+    "test": "node --test 'test/*.test.ts'",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "peerDependencies": {
+    "mapbox-gl": "3.x",
+    "maplibre-gl": "6.x"
+  },
+  "peerDependenciesMeta": {
+    "maplibre-gl": {
+      "optional": true
+    },
+    "mapbox-gl": {
+      "optional": true
+    }
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "maplibre-gl": "^6.23.0",
+    "typescript": "^7.1.2"
+  }
+}

@@ -1,0 +1,1562 @@
+{
+  "params": {
+    "base": -11000.0,
+    "eps_min": 0.05,
+    "k": 0.02,
+    "tile_size": 512
+  },
+  "steps": [
+    {
+      "adaptive": 6261.72119140625,
+      "mapbox": 3276.8,
+      "terrarium": 4096.0,
+      "tile_size": 256,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "adaptive": 3130.860595703125,
+      "mapbox": 1638.4,
+      "terrarium": 2048.0,
+      "tile_size": 512,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "adaptive": 1247.76318359375,
+      "mapbox": 819.2,
+      "terrarium": 1024.0,
+      "tile_size": 256,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "adaptive": 623.881591796875,
+      "mapbox": 409.6,
+      "terrarium": 512.0,
+      "tile_size": 512,
+      "y": 0,
+      "z": 1
+    },
+    {
+      "adaptive": 1247.76318359375,
+      "mapbox": 819.2,
+      "terrarium": 1024.0,
+      "tile_size": 256,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "adaptive": 623.881591796875,
+      "mapbox": 409.6,
+      "terrarium": 512.0,
+      "tile_size": 512,
+      "y": 1,
+      "z": 1
+    },
+    {
+      "adaptive": 294.1016540527344,
+      "mapbox": 204.8,
+      "terrarium": 256.0,
+      "tile_size": 256,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "adaptive": 147.0508270263672,
+      "mapbox": 102.4,
+      "terrarium": 128.0,
+      "tile_size": 512,
+      "y": 0,
+      "z": 2
+    },
+    {
+      "adaptive": 1181.805419921875,
+      "mapbox": 819.2,
+      "terrarium": 1024.0,
+      "tile_size": 256,
+      "y": 1,
+      "z": 2
+    },
+    {
+      "adaptive": 590.9027099609375,
+      "mapbox": 409.6,
+      "terrarium": 512.0,
+      "tile_size": 512,
+      "y": 1,
+      "z": 2
+    },
+    {
+      "adaptive": 1181.805419921875,
+      "mapbox": 819.2,
+      "terrarium": 1024.0,
+      "tile_size": 256,
+      "y": 2,
+      "z": 2
+    },
+    {
+      "adaptive": 590.9027099609375,
+      "mapbox": 409.6,
+      "terrarium": 512.0,
+      "tile_size": 512,
+      "y": 2,
+      "z": 2
+    },
+    {
+      "adaptive": 294.1016540527344,
+      "mapbox": 204.8,
+      "terrarium": 256.0,
+      "tile_size": 256,
+      "y": 3,
+      "z": 2
+    },
+    {
+      "adaptive": 147.0508270263672,
+      "mapbox": 102.4,
+      "terrarium": 128.0,
+      "tile_size": 512,
+      "y": 3,
+      "z": 2
+    },
+    {
+      "adaptive": 99.77672576904297,
+      "mapbox": 51.2,
+      "terrarium": 64.0,
+      "tile_size": 256,
+      "y": 0,
+      "z": 3
+    },
+    {
+      "adaptive": 49.888362884521484,
+      "mapbox": 25.6,
+      "terrarium": 32.0,
+      "tile_size": 512,
+      "y": 0,
+      "z": 3
+    },
+    {
+      "adaptive": 215.48887634277344,
+      "mapbox": 204.8,
+      "terrarium": 128.0,
+      "tile_size": 256,
+      "y": 1,
+      "z": 3
+    },
+    {
+      "adaptive": 107.74443817138672,
+      "mapbox": 102.4,
+      "terrarium": 64.0,
+      "tile_size": 512,
+      "y": 1,
+      "z": 3
+    },
+    {
+      "adaptive": 440.2158203125,
+      "mapbox": 409.6,
+      "terrarium": 256.0,
+      "tile_size": 256,
+      "y": 2,
+      "z": 3
+    },
+    {
+      "adaptive": 220.10791015625,
+      "mapbox": 204.8,
+      "terrarium": 128.0,
+      "tile_size": 512,
+      "y": 2,
+      "z": 3
+    },
+    {
+      "adaptive": 726.011962890625,
+      "mapbox": 409.6,
+      "terrarium": 512.0,
+      "tile_size": 256,
+      "y": 4,
+      "z": 3
+    },
+    {
+      "adaptive": 363.0059814453125,
+      "mapbox": 204.8,
+      "terrarium": 256.0,
+      "tile_size": 512,
+      "y": 4,
+      "z": 3
+    },
+    {
+      "adaptive": 99.77672576904297,
+      "mapbox": 51.2,
+      "terrarium": 64.0,
+      "tile_size": 256,
+      "y": 7,
+      "z": 3
+    },
+    {
+      "adaptive": 49.888362884521484,
+      "mapbox": 25.6,
+      "terrarium": 32.0,
+      "tile_size": 512,
+      "y": 7,
+      "z": 3
+    },
+    {
+      "adaptive": 41.048892974853516,
+      "mapbox": 25.6,
+      "terrarium": 32.0,
+      "tile_size": 256,
+      "y": 0,
+      "z": 4
+    },
+    {
+      "adaptive": 20.524446487426758,
+      "mapbox": 12.8,
+      "terrarium": 16.0,
+      "tile_size": 512,
+      "y": 0,
+      "z": 4
+    },
+    {
+      "adaptive": 89.09539031982422,
+      "mapbox": 51.2,
+      "terrarium": 64.0,
+      "tile_size": 256,
+      "y": 2,
+      "z": 4
+    },
+    {
+      "adaptive": 44.54769515991211,
+      "mapbox": 25.6,
+      "terrarium": 32.0,
+      "tile_size": 512,
+      "y": 2,
+      "z": 4
+    },
+    {
+      "adaptive": 257.1529541015625,
+      "mapbox": 204.8,
+      "terrarium": 256.0,
+      "tile_size": 256,
+      "y": 5,
+      "z": 4
+    },
+    {
+      "adaptive": 128.57647705078125,
+      "mapbox": 102.4,
+      "terrarium": 128.0,
+      "tile_size": 512,
+      "y": 5,
+      "z": 4
+    },
+    {
+      "adaptive": 383.932861328125,
+      "mapbox": 204.8,
+      "terrarium": 256.0,
+      "tile_size": 256,
+      "y": 8,
+      "z": 4
+    },
+    {
+      "adaptive": 191.9664306640625,
+      "mapbox": 102.4,
+      "terrarium": 128.0,
+      "tile_size": 512,
+      "y": 8,
+      "z": 4
+    },
+    {
+      "adaptive": 41.048892974853516,
+      "mapbox": 25.6,
+      "terrarium": 32.0,
+      "tile_size": 256,
+      "y": 15,
+      "z": 4
+    },
+    {
+      "adaptive": 20.524446487426758,
+      "mapbox": 12.8,
+      "terrarium": 16.0,
+      "tile_size": 512,
+      "y": 15,
+      "z": 4
+    },
+    {
+      "adaptive": 18.614368438720703,
+      "mapbox": 12.8,
+      "terrarium": 16.0,
+      "tile_size": 256,
+      "y": 0,
+      "z": 5
+    },
+    {
+      "adaptive": 9.307184219360352,
+      "mapbox": 6.4,
+      "terrarium": 8.0,
+      "tile_size": 512,
+      "y": 0,
+      "z": 5
+    },
+    {
+      "adaptive": 40.476802825927734,
+      "mapbox": 25.6,
+      "terrarium": 32.0,
+      "tile_size": 256,
+      "y": 4,
+      "z": 5
+    },
+    {
+      "adaptive": 20.238401412963867,
+      "mapbox": 12.8,
+      "terrarium": 16.0,
+      "tile_size": 512,
+      "y": 4,
+      "z": 5
+    },
+    {
+      "adaptive": 119.16835021972656,
+      "mapbox": 102.4,
+      "terrarium": 64.0,
+      "tile_size": 256,
+      "y": 10,
+      "z": 5
+    },
+    {
+      "adaptive": 59.58417510986328,
+      "mapbox": 51.2,
+      "terrarium": 32.0,
+      "tile_size": 512,
+      "y": 10,
+      "z": 5
+    },
+    {
+      "adaptive": 194.7395477294922,
+      "mapbox": 102.4,
+      "terrarium": 128.0,
+      "tile_size": 256,
+      "y": 16,
+      "z": 5
+    },
+    {
+      "adaptive": 97.3697738647461,
+      "mapbox": 51.2,
+      "terrarium": 64.0,
+      "tile_size": 512,
+      "y": 16,
+      "z": 5
+    },
+    {
+      "adaptive": 18.614368438720703,
+      "mapbox": 12.8,
+      "terrarium": 16.0,
+      "tile_size": 256,
+      "y": 31,
+      "z": 5
+    },
+    {
+      "adaptive": 9.307184219360352,
+      "mapbox": 6.4,
+      "terrarium": 8.0,
+      "tile_size": 512,
+      "y": 31,
+      "z": 5
+    },
+    {
+      "adaptive": 8.863229751586914,
+      "mapbox": 6.4,
+      "terrarium": 8.0,
+      "tile_size": 256,
+      "y": 0,
+      "z": 6
+    },
+    {
+      "adaptive": 4.431614875793457,
+      "mapbox": 3.2,
+      "terrarium": 4.0,
+      "tile_size": 512,
+      "y": 0,
+      "z": 6
+    },
+    {
+      "adaptive": 21.232952117919922,
+      "mapbox": 12.8,
+      "terrarium": 16.0,
+      "tile_size": 256,
+      "y": 9,
+      "z": 6
+    },
+    {
+      "adaptive": 10.616476058959961,
+      "mapbox": 6.4,
+      "terrarium": 8.0,
+      "tile_size": 512,
+      "y": 9,
+      "z": 6
+    },
+    {
+      "adaptive": 61.92141342163086,
+      "mapbox": 51.2,
+      "terrarium": 32.0,
+      "tile_size": 256,
+      "y": 21,
+      "z": 6
+    },
+    {
+      "adaptive": 30.96070671081543,
+      "mapbox": 25.6,
+      "terrarium": 16.0,
+      "tile_size": 512,
+      "y": 21,
+      "z": 6
+    },
+    {
+      "adaptive": 97.72163391113281,
+      "mapbox": 51.2,
+      "terrarium": 64.0,
+      "tile_size": 256,
+      "y": 32,
+      "z": 6
+    },
+    {
+      "adaptive": 48.860816955566406,
+      "mapbox": 25.6,
+      "terrarium": 32.0,
+      "tile_size": 512,
+      "y": 32,
+      "z": 6
+    },
+    {
+      "adaptive": 8.863229751586914,
+      "mapbox": 6.4,
+      "terrarium": 8.0,
+      "tile_size": 256,
+      "y": 63,
+      "z": 6
+    },
+    {
+      "adaptive": 4.431614875793457,
+      "mapbox": 3.2,
+      "terrarium": 4.0,
+      "tile_size": 512,
+      "y": 63,
+      "z": 6
+    },
+    {
+      "adaptive": 4.324596405029297,
+      "mapbox": 3.2,
+      "terrarium": 4.0,
+      "tile_size": 256,
+      "y": 0,
+      "z": 7
+    },
+    {
+      "adaptive": 2.1622982025146484,
+      "mapbox": 1.6,
+      "terrarium": 2.0,
+      "tile_size": 512,
+      "y": 0,
+      "z": 7
+    },
+    {
+      "adaptive": 10.364996910095215,
+      "mapbox": 6.4,
+      "terrarium": 8.0,
+      "tile_size": 256,
+      "y": 18,
+      "z": 7
+    },
+    {
+      "adaptive": 5.182498455047607,
+      "mapbox": 3.2,
+      "terrarium": 4.0,
+      "tile_size": 512,
+      "y": 18,
+      "z": 7
+    },
+    {
+      "adaptive": 30.374303817749023,
+      "mapbox": 25.6,
+      "terrarium": 16.0,
+      "tile_size": 256,
+      "y": 42,
+      "z": 7
+    },
+    {
+      "adaptive": 15.187151908874512,
+      "mapbox": 12.8,
+      "terrarium": 8.0,
+      "tile_size": 512,
+      "y": 42,
+      "z": 7
+    },
+    {
+      "adaptive": 48.904964447021484,
+      "mapbox": 25.6,
+      "terrarium": 32.0,
+      "tile_size": 256,
+      "y": 64,
+      "z": 7
+    },
+    {
+      "adaptive": 24.452482223510742,
+      "mapbox": 12.8,
+      "terrarium": 16.0,
+      "tile_size": 512,
+      "y": 64,
+      "z": 7
+    },
+    {
+      "adaptive": 4.324596405029297,
+      "mapbox": 3.2,
+      "terrarium": 4.0,
+      "tile_size": 256,
+      "y": 127,
+      "z": 7
+    },
+    {
+      "adaptive": 2.1622982025146484,
+      "mapbox": 1.6,
+      "terrarium": 2.0,
+      "tile_size": 512,
+      "y": 127,
+      "z": 7
+    },
+    {
+      "adaptive": 2.136026382446289,
+      "mapbox": 1.6,
+      "terrarium": 2.0,
+      "tile_size": 256,
+      "y": 0,
+      "z": 8
+    },
+    {
+      "adaptive": 1.0680131912231445,
+      "mapbox": 0.8,
+      "terrarium": 1.0,
+      "tile_size": 512,
+      "y": 0,
+      "z": 8
+    },
+    {
+      "adaptive": 5.120697498321533,
+      "mapbox": 3.2,
+      "terrarium": 4.0,
+      "tile_size": 256,
+      "y": 36,
+      "z": 8
+    },
+    {
+      "adaptive": 2.5603487491607666,
+      "mapbox": 1.6,
+      "terrarium": 2.0,
+      "tile_size": 512,
+      "y": 36,
+      "z": 8
+    },
+    {
+      "adaptive": 15.333505630493164,
+      "mapbox": 12.8,
+      "terrarium": 8.0,
+      "tile_size": 256,
+      "y": 85,
+      "z": 8
+    },
+    {
+      "adaptive": 7.666752815246582,
+      "mapbox": 6.4,
+      "terrarium": 4.0,
+      "tile_size": 512,
+      "y": 85,
+      "z": 8
+    },
+    {
+      "adaptive": 24.458005905151367,
+      "mapbox": 12.8,
+      "terrarium": 16.0,
+      "tile_size": 256,
+      "y": 128,
+      "z": 8
+    },
+    {
+      "adaptive": 12.229002952575684,
+      "mapbox": 6.4,
+      "terrarium": 8.0,
+      "tile_size": 512,
+      "y": 128,
+      "z": 8
+    },
+    {
+      "adaptive": 2.136026382446289,
+      "mapbox": 1.6,
+      "terrarium": 2.0,
+      "tile_size": 256,
+      "y": 255,
+      "z": 8
+    },
+    {
+      "adaptive": 1.0680131912231445,
+      "mapbox": 0.8,
+      "terrarium": 1.0,
+      "tile_size": 512,
+      "y": 255,
+      "z": 8
+    },
+    {
+      "adaptive": 1.0615047216415405,
+      "mapbox": 0.8,
+      "terrarium": 1.0,
+      "tile_size": 256,
+      "y": 0,
+      "z": 9
+    },
+    {
+      "adaptive": 0.5307523608207703,
+      "mapbox": 0.4,
+      "terrarium": 0.5,
+      "tile_size": 512,
+      "y": 0,
+      "z": 9
+    },
+    {
+      "adaptive": 2.5757546424865723,
+      "mapbox": 1.6,
+      "terrarium": 2.0,
+      "tile_size": 256,
+      "y": 73,
+      "z": 9
+    },
+    {
+      "adaptive": 1.2878773212432861,
+      "mapbox": 0.8,
+      "terrarium": 1.0,
+      "tile_size": 512,
+      "y": 73,
+      "z": 9
+    },
+    {
+      "adaptive": 7.630132675170898,
+      "mapbox": 6.4,
+      "terrarium": 4.0,
+      "tile_size": 256,
+      "y": 170,
+      "z": 9
+    },
+    {
+      "adaptive": 3.815066337585449,
+      "mapbox": 3.2,
+      "terrarium": 2.0,
+      "tile_size": 512,
+      "y": 170,
+      "z": 9
+    },
+    {
+      "adaptive": 12.229693412780762,
+      "mapbox": 6.4,
+      "terrarium": 8.0,
+      "tile_size": 256,
+      "y": 256,
+      "z": 9
+    },
+    {
+      "adaptive": 6.114846706390381,
+      "mapbox": 3.2,
+      "terrarium": 4.0,
+      "tile_size": 512,
+      "y": 256,
+      "z": 9
+    },
+    {
+      "adaptive": 1.0615047216415405,
+      "mapbox": 0.8,
+      "terrarium": 1.0,
+      "tile_size": 256,
+      "y": 511,
+      "z": 9
+    },
+    {
+      "adaptive": 0.5307523608207703,
+      "mapbox": 0.4,
+      "terrarium": 0.5,
+      "tile_size": 512,
+      "y": 511,
+      "z": 9
+    },
+    {
+      "adaptive": 0.5291326642036438,
+      "mapbox": 0.4,
+      "terrarium": 0.5,
+      "tile_size": 256,
+      "y": 0,
+      "z": 10
+    },
+    {
+      "adaptive": 0.2645663321018219,
+      "mapbox": 0.2,
+      "terrarium": 0.25,
+      "tile_size": 512,
+      "y": 0,
+      "z": 10
+    },
+    {
+      "adaptive": 1.2840203046798706,
+      "mapbox": 0.8,
+      "terrarium": 1.0,
+      "tile_size": 256,
+      "y": 146,
+      "z": 10
+    },
+    {
+      "adaptive": 0.6420101523399353,
+      "mapbox": 0.4,
+      "terrarium": 0.5,
+      "tile_size": 512,
+      "y": 146,
+      "z": 10
+    },
+    {
+      "adaptive": 3.8242175579071045,
+      "mapbox": 3.2,
+      "terrarium": 2.0,
+      "tile_size": 256,
+      "y": 341,
+      "z": 10
+    },
+    {
+      "adaptive": 1.9121087789535522,
+      "mapbox": 1.6,
+      "terrarium": 1.0,
+      "tile_size": 512,
+      "y": 341,
+      "z": 10
+    },
+    {
+      "adaptive": 6.114933013916016,
+      "mapbox": 3.2,
+      "terrarium": 4.0,
+      "tile_size": 256,
+      "y": 512,
+      "z": 10
+    },
+    {
+      "adaptive": 3.057466506958008,
+      "mapbox": 1.6,
+      "terrarium": 2.0,
+      "tile_size": 512,
+      "y": 512,
+      "z": 10
+    },
+    {
+      "adaptive": 0.5291326642036438,
+      "mapbox": 0.4,
+      "terrarium": 0.5,
+      "tile_size": 256,
+      "y": 1023,
+      "z": 10
+    },
+    {
+      "adaptive": 0.2645663321018219,
+      "mapbox": 0.2,
+      "terrarium": 0.25,
+      "tile_size": 512,
+      "y": 1023,
+      "z": 10
+    },
+    {
+      "adaptive": 0.2641623020172119,
+      "mapbox": 0.2,
+      "terrarium": 0.25,
+      "tile_size": 256,
+      "y": 0,
+      "z": 11
+    },
+    {
+      "adaptive": 0.13208115100860596,
+      "mapbox": 0.1,
+      "terrarium": 0.125,
+      "tile_size": 512,
+      "y": 0,
+      "z": 11
+    },
+    {
+      "adaptive": 0.641048014163971,
+      "mapbox": 0.4,
+      "terrarium": 0.5,
+      "tile_size": 256,
+      "y": 292,
+      "z": 11
+    },
+    {
+      "adaptive": 0.3205240070819855,
+      "mapbox": 0.2,
+      "terrarium": 0.25,
+      "tile_size": 512,
+      "y": 292,
+      "z": 11
+    },
+    {
+      "adaptive": 1.9098204374313354,
+      "mapbox": 1.6,
+      "terrarium": 1.0,
+      "tile_size": 256,
+      "y": 682,
+      "z": 11
+    },
+    {
+      "adaptive": 0.9549102187156677,
+      "mapbox": 0.8,
+      "terrarium": 0.5,
+      "tile_size": 512,
+      "y": 682,
+      "z": 11
+    },
+    {
+      "adaptive": 3.0574774742126465,
+      "mapbox": 1.6,
+      "terrarium": 2.0,
+      "tile_size": 256,
+      "y": 1024,
+      "z": 11
+    },
+    {
+      "adaptive": 1.5287387371063232,
+      "mapbox": 0.8,
+      "terrarium": 1.0,
+      "tile_size": 512,
+      "y": 1024,
+      "z": 11
+    },
+    {
+      "adaptive": 0.2641623020172119,
+      "mapbox": 0.2,
+      "terrarium": 0.25,
+      "tile_size": 256,
+      "y": 2047,
+      "z": 11
+    },
+    {
+      "adaptive": 0.13208115100860596,
+      "mapbox": 0.1,
+      "terrarium": 0.125,
+      "tile_size": 512,
+      "y": 2047,
+      "z": 11
+    },
+    {
+      "adaptive": 0.1319802701473236,
+      "mapbox": 0.1,
+      "terrarium": 0.125,
+      "tile_size": 256,
+      "y": 0,
+      "z": 12
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 0,
+      "z": 12
+    },
+    {
+      "adaptive": 0.3207644522190094,
+      "mapbox": 0.2,
+      "terrarium": 0.25,
+      "tile_size": 256,
+      "y": 585,
+      "z": 12
+    },
+    {
+      "adaptive": 0.1603822261095047,
+      "mapbox": 0.1,
+      "terrarium": 0.125,
+      "tile_size": 512,
+      "y": 585,
+      "z": 12
+    },
+    {
+      "adaptive": 0.9554822444915771,
+      "mapbox": 0.8,
+      "terrarium": 0.5,
+      "tile_size": 256,
+      "y": 1365,
+      "z": 12
+    },
+    {
+      "adaptive": 0.4777411222457886,
+      "mapbox": 0.4,
+      "terrarium": 0.25,
+      "tile_size": 512,
+      "y": 1365,
+      "z": 12
+    },
+    {
+      "adaptive": 1.5287400484085083,
+      "mapbox": 0.8,
+      "terrarium": 1.0,
+      "tile_size": 256,
+      "y": 2048,
+      "z": 12
+    },
+    {
+      "adaptive": 0.7643700242042542,
+      "mapbox": 0.4,
+      "terrarium": 0.5,
+      "tile_size": 512,
+      "y": 2048,
+      "z": 12
+    },
+    {
+      "adaptive": 0.1319802701473236,
+      "mapbox": 0.1,
+      "terrarium": 0.125,
+      "tile_size": 256,
+      "y": 4095,
+      "z": 12
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 4095,
+      "z": 12
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 0,
+      "z": 13
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 0,
+      "z": 13
+    },
+    {
+      "adaptive": 0.16032209992408752,
+      "mapbox": 0.1,
+      "terrarium": 0.125,
+      "tile_size": 256,
+      "y": 1170,
+      "z": 13
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 1170,
+      "z": 13
+    },
+    {
+      "adaptive": 0.47759810090065,
+      "mapbox": 0.4,
+      "terrarium": 0.25,
+      "tile_size": 256,
+      "y": 2730,
+      "z": 13
+    },
+    {
+      "adaptive": 0.238799050450325,
+      "mapbox": 0.2,
+      "terrarium": 0.125,
+      "tile_size": 512,
+      "y": 2730,
+      "z": 13
+    },
+    {
+      "adaptive": 0.7643702030181885,
+      "mapbox": 0.4,
+      "terrarium": 0.5,
+      "tile_size": 256,
+      "y": 4096,
+      "z": 13
+    },
+    {
+      "adaptive": 0.38218510150909424,
+      "mapbox": 0.2,
+      "terrarium": 0.25,
+      "tile_size": 512,
+      "y": 4096,
+      "z": 13
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 8191,
+      "z": 13
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 8191,
+      "z": 13
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 0,
+      "z": 14
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 0,
+      "z": 14
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 2340,
+      "z": 14
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 2340,
+      "z": 14
+    },
+    {
+      "adaptive": 0.23883479833602905,
+      "mapbox": 0.2,
+      "terrarium": 0.125,
+      "tile_size": 256,
+      "y": 5461,
+      "z": 14
+    },
+    {
+      "adaptive": 0.11941739916801453,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 5461,
+      "z": 14
+    },
+    {
+      "adaptive": 0.3821851313114166,
+      "mapbox": 0.2,
+      "terrarium": 0.25,
+      "tile_size": 256,
+      "y": 8192,
+      "z": 14
+    },
+    {
+      "adaptive": 0.1910925656557083,
+      "mapbox": 0.1,
+      "terrarium": 0.125,
+      "tile_size": 512,
+      "y": 8192,
+      "z": 14
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 16383,
+      "z": 14
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 16383,
+      "z": 14
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 0,
+      "z": 15
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 0,
+      "z": 15
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 4681,
+      "z": 15
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 4681,
+      "z": 15
+    },
+    {
+      "adaptive": 0.11940846592187881,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 10922,
+      "z": 15
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 10922,
+      "z": 15
+    },
+    {
+      "adaptive": 0.1910925656557083,
+      "mapbox": 0.1,
+      "terrarium": 0.125,
+      "tile_size": 256,
+      "y": 16384,
+      "z": 15
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 16384,
+      "z": 15
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 32767,
+      "z": 15
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 32767,
+      "z": 15
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 0,
+      "z": 16
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 0,
+      "z": 16
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 9362,
+      "z": 16
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 9362,
+      "z": 16
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 21845,
+      "z": 16
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 21845,
+      "z": 16
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 32768,
+      "z": 16
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 32768,
+      "z": 16
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 65535,
+      "z": 16
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 65535,
+      "z": 16
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 0,
+      "z": 17
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 0,
+      "z": 17
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 18724,
+      "z": 17
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 18724,
+      "z": 17
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 43690,
+      "z": 17
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 43690,
+      "z": 17
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 65536,
+      "z": 17
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 65536,
+      "z": 17
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 131071,
+      "z": 17
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 131071,
+      "z": 17
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 0,
+      "z": 18
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 0,
+      "z": 18
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 37449,
+      "z": 18
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 37449,
+      "z": 18
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 87381,
+      "z": 18
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 87381,
+      "z": 18
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 131072,
+      "z": 18
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 131072,
+      "z": 18
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 262143,
+      "z": 18
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 262143,
+      "z": 18
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 0,
+      "z": 19
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 0,
+      "z": 19
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 74898,
+      "z": 19
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 74898,
+      "z": 19
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 174762,
+      "z": 19
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 174762,
+      "z": 19
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 262144,
+      "z": 19
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 262144,
+      "z": 19
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 524287,
+      "z": 19
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 524287,
+      "z": 19
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 0,
+      "z": 20
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 0,
+      "z": 20
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 149796,
+      "z": 20
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 149796,
+      "z": 20
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 349525,
+      "z": 20
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 349525,
+      "z": 20
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 524288,
+      "z": 20
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 524288,
+      "z": 20
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 256,
+      "y": 1048575,
+      "z": 20
+    },
+    {
+      "adaptive": 0.09999999403953552,
+      "mapbox": 0.1,
+      "terrarium": 0.0625,
+      "tile_size": 512,
+      "y": 1048575,
+      "z": 20
+    }
+  ]
+}
